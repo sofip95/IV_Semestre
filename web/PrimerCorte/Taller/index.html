@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!--Sofía Pérez Vanegas y Mariana Valencia Henao-->
+<body style="width: 100vw;">   
+        <form style=" justify-self: center;  width: 1200px; ">
+            
+            <table border="1" style="width: 100%;">
+                <tr>
+                    <th colspan="4" style="  background-color: black; color: white; border-color: blue; border-width:3px; font-size: 20px;">Curriculum</th>
+                </tr>
+                <tr> 
+                    <th colspan="4" style="background-color: grey; border-color: blue; border-width:3px; font-size: 20px;">Datos Personales</th>
+                </tr>
+                <tr style="text-align: center; background-color: rgb(204, 204, 204);">
+                    <td>Imagen</td>
+                    <td>Nombre</td>
+                    <td>Apellido</td>
+                    <td>Fecha de Nacimiento</td>
+                </tr>
+                <tr>
+                    <td rowspan="5" style="justify-content: center; width: 70px; border-style: bold; border-width: 2px;"><img src="imgs/people-man.png" alt="people-man" width="100%" ></td>
+                    <td style="border-style: hidden;"><input type="text" name="name" id="name" value="Jose Luis" style="width: 98%;"></td>
+                    <td style="border-style: hidden;"><input type="text" name="lastname" id="lastname" value="Granada Pérez" style="width: 98%;"></td>
+                    <td style="border-style: hidden;"><input type="date" value="1997-09-17" name="fecha_nacimiento" id="fecha_nacimiento" style="width: 98%;" ></td>
+                </tr>
+                <tr style="text-align: center; background-color: rgb(204, 204, 204);">
+                    <td>Direccion</td>
+                    <td>Telefono</td>
+                    <td>Email</td>
+                </tr>
+                <tr>
+                    
+                    <td style="border-style: hidden;"><input type="text" name="address" id="address" value="Cra 31B #123-17 Barrio Las Cabañas" style="width: 98%;"></td>
+                    <td style="border-style: hidden;"><input type="text" name="phone" id="phone" value="(+57) 318 564 0910" style="width: 98%;"></td>
+                    <td style="border-style: hidden;"><input type="text" name="email" id="email" value="J.L.perezg@gmail.com" style="width: 98%;"></td>
+                </tr>
+                <tr style="text-align: center; background-color: rgb(204, 204, 204);">
+                    <td>Género</td>
+                    <td>Nacionalidad</td>
+                    <td>Estado Civil</td>
+                </tr>
+                <tr>
+                    <td style="border-style: hidden;">
+                        <select name="gender" id="gender" style="width: 100%;">
+                        <option value="m">Femenino</option>
+                        <option value="f">Masculino</option>
+                        <option value="n">Ninguno</option>
+                        <option>Other</option> 
+                      </select>
+                    </td>
+                    <td style="border-style: hidden;">
+                        <select name="nacionality" id="nacionality" style="width: 100%;">
+                        <option>Colombiano</option>
+                        <option>Argentino</option>
+                        <option>Chileno</option>
+                        <option>Other</option> 
+                      </select>
+                    </td>
+                    <td style="border-style: hidden; text-align: center;">
+                        <label for="m-status">Soltero/a</label>
+                        <input type="radio" name="m-status" id="m-status" value="Single">
+                        <label for="m-status">Casado/a</label>
+                        <input type="radio" name="m-status" id="m-status" value="Married">
+                        <label for="m-status">Divorciado/a</label>
+                        <input type="radio" name="m-status" id="m-status" value="Divorced">
+                        <label for="m-status">Viudo/a</label>
+                        <input type="radio" name="m-status" id="m-status" value="Other">
+                    </td>
+                </tr>
+                <th colspan="4"  style="height: 20px; background-color: rgb(255, 255, 255); width: 100%;border-color: rgb(0, 0, 0);"></th>
+
+            </table>
+        </form>
+        <form id="form-datos-informacion" style= " justify-self: center; width:1200px; border-color: black; border-style: bold; ">
+            <table border="1" style="width: 100%;">
+                <tr >
+                    <th colspan="3" style="background-color: gray; width: 100%;border-color: blue; border-width:3px;">Datos de Formación</th>
+                </tr>
+                <tr  style=" background-color: rgb(204, 204, 204)" >
+                 <td style="text-align: center;">Nivel de Escolaridad</td> 
+                    <td style="text-align: center;">Otro,cuál?</td>
+                    <td style="text-align: center;">Institución </td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; ">
+                        <label for="">sin estudio   s</label>
+                        <input type="radio">
+                        <label for="">| Primaria</label>
+                        <input type="radio">
+                        <label for="">| Secundaria</label>
+                        <input type="radio">
+                        <label for="">| Pregrado</label>
+                        <input type="radio">
+                        <label for="">| Posgrado</label>
+                        <input type="radio">
+                    </td>
+                    <td>
+                        <input type="text" value="Cual?" style="justify-self: center; margin: 1px; width: 96%;" >
+                    </td>
+                    <td>    
+                        <input type="text" value="Cual?"style="align-content:center; margin: 1px; width: 96%;"  >
+                    </td>
+                </tr>
+                <th colspan="3"  style="height: 20px; background-color: rgb(255, 255, 255); width: 100%;border-color: rgb(0, 0, 0);"></th>
+
+            </table>
+        
+        </form>
+        <form id="form-experiencia-laboral"style=" justify-self: center; border-color: black; border-style: bold; width: 1200px; ">
+               <table border="1" style="width: 100%;">
+                
+                <tr >
+                    <th colspan="4" style="background-color: gray; width: 100%;border-color: blue; border-width:3px; font-size: 20px;">Experiencia Laboral</th>
+                </tr>
+                <tr >
+                    <th colspan="4" style="background-color: rgb(165, 165, 165); width: 100%;border-color: rgb(115, 255, 0); border-width:3px; font-size: 16px;">Últimos 3 empleos </th> 
+                </tr>
+                <tr >
+                    <th colspan="4" style="background-color: rgb(255, 255, 255); width: 100%;border-color:red; border-width:3px;">Empleo #3</th>                
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="background-color: rgb(218, 218, 218); text-align: center; width: 40%;">Nombre de la Empresa</td>
+                     <td colspan="2"><input type="text" name="name" id="name" value="Institucion Nueva Granada, Valencia - España" style="width: 98%;"></td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Tipo de Empresa</td>
+                    <td>
+                        <select name="empresa" id="empresa" style="width: 100%;">
+                            <option>Mixta</option>
+                            <option>Pública</option>
+                            <option>Privada</option>
+                          </select>
+                    </td>
+                    <td style="background-color: rgb(218, 218, 218); width: 28%;">Tipo de Contrato</td>
+                    <td> <label for="contrato">P.S</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="P.S">|
+                        <label for="contrato">Indefinido</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Indefinido">|
+                        <label for="contrato">Término Fijo</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Término Fijo">|
+                        <label for="contrato">Obra o Labor</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Obra o Labor">
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de ingreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2021-09-11" name="fecha_ingreso" id="fecha_ingreso" style="width: 98%;" ></td>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de egreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2025-02-27" name="fecha_egreso" id="fecha_egreso" style="width: 98%;" ></td>
+                </tr>
+                <tr >
+                    <th colspan="4" style="background-color: rgb(255, 255, 255); width: 100%;border-color:red; border-width:3px;">Empleo #2</th>                
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="background-color: rgb(218, 218, 218); text-align: center; width: 40%;">Nombre de la Empresa</td>
+                     <td colspan="2"><input type="text" name="name" id="name" value="Institucion Nueva Granada, Valencia - España" style="width: 98%;"></td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Tipo de Empresa</td>
+                    <td>
+                        <select name="empresa" id="empresa" style="width: 100%;">
+                            <option>Mixta</option>
+                            <option>Pública</option>
+                            <option>Privada</option>
+                          </select>
+                    </td>
+                    <td style="background-color: rgb(218, 218, 218); width: 28%;">Tipo de Contrato</td>
+                    <td> <label for="contrato">P.S</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="P.S">|
+                        <label for="contrato">Indefinido</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Indefinido">|
+                        <label for="contrato">Término Fijo</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Término Fijo">|
+                        <label for="contrato">Obra o Labor</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Obra o Labor">
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de ingreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2021-09-11" name="fecha_ingreso" id="fecha_ingreso" style="width: 98%;" ></td>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de egreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2025-02-27" name="fecha_egreso" id="fecha_egreso" style="width: 98%;" ></td>
+                </tr>
+                <tr >
+                    <th colspan="4" style="background-color: rgb(255, 255, 255); width: 100%;border-color:red; border-width:3px;">Empleo #1</th>                
+                </tr>
+                
+                <tr>
+                    <td colspan="2" style="background-color: rgb(218, 218, 218); text-align: center; width: 40%;">Nombre de la Empresa</td>
+                     <td colspan="2"><input type="text" name="name" id="name" value="Institucion Nueva Granada, Valencia - España" style="width: 98%;"></td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Tipo de Empresa</td>
+                    <td>
+                        <select name="empresa" id="empresa" style="width: 100%;">
+                            <option>Mixta</option>
+                            <option>Pública</option>
+                            <option>Privada</option>
+                          </select>
+                    </td>
+                    <td style="background-color: rgb(218, 218, 218); width: 28%;">Tipo de Contrato</td>
+                    <td> <label for="contrato">P.S</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="P.S">|
+                        <label for="contrato">Indefinido</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Indefinido">|
+                        <label for="contrato">Término Fijo</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Término Fijo">|
+                        <label for="contrato">Obra o Labor</label>
+                        <input type="checkbox" name="contrato" id="contrato" value="Obra o Labor">
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de ingreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2021-09-11" name="fecha_ingreso" id="fecha_ingreso" style="width: 98%;" ></td>
+                    <td style="background-color: rgb(218, 218, 218); text-align: center; width: 10%;">Fecha de egreso</td> 
+                    <td style="border-style: hidden;"><input type="date" value="2025-02-27" name="fecha_egreso" id="fecha_egreso" style="width: 98%;" ></td>
+                </tr>
+
+               </table>
+                   
+                </form>
+                    
+        </form>
+</body>
+</html>

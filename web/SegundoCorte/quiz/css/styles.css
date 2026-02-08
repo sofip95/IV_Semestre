@@ -1,0 +1,17 @@
+@font-face {
+    font-family: Bungee-Regular;
+    src: url(../fonts/BungeeTint-Regular.ttf);
+}
+
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row-reverse;
+    font-family: Bungee-Regular;
+}
+.header > div:nth-child(2n){
+    color: blue;
+}
+.header > div:nth-child(2n+1){
+    color: red;
+}

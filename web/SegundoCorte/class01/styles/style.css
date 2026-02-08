@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+display: flex;
+justify-content:  center;
+
+}
+.container{
+    display: flex;
+    justify-content: baseline;
+    flex-direction: column;
+    background-color: antiquewhite;
+    width: 500px;
+    height: 400px;
+    border-color: aquamarine;
+    border-style: ridge;
+}
+h3{
+    text-align: center;
+    text-decoration: overline;
+    text-decoration-color: brown;
+    width: 100%;
+}
+
+.row{
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    background-color: aquamarine;
+    width: auto;
+    
+}
+.col{
+    background-color: aliceblue;
+}
+.col#col1{
+    border-style: dotted;
+     background-color: blueviolet;
+  }
+.row#row2 p{
+    background-color: brown;
+    color: aliceblue;
+}
+

@@ -1,0 +1,62 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.container{
+    display: flex;
+    padding: 20px;
+    margin: 20px;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    border-style: ridge;
+    border-radius: 30px;
+    border-color: rgb(249, 60, 255);
+    border-width: 5px;
+    background-color: rgb(253, 214, 246);
+}
+.table{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+.row{
+    display: flex;
+    padding: 10px;
+    justify-self: center;
+    justify-content: center;
+    background-color: aliceblue;
+    
+}
+.letter{
+    padding: 5px;
+    width: 5%;
+}
+.letter:hover{
+background-color: rgb(240, 167, 255);
+border-radius: 50px;
+border-style: groove;
+}
+.country{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.country-list{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: center;
+}
+.option{
+    background-color: aliceblue;
+    border-radius: 30px;
+    border-color: black;
+    width: 70%;
+    height: 30px;
+    text-align: center;
+}
+
+input[type="checkbox"i]{
+    cursor: progress;
+}

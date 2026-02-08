@@ -1,0 +1,36 @@
+services:
+  database:
+    build: 
+      context: ./MySQL
+      dockerfile: Dockerfile
+    container_name: database_eam_test_1
+    restart: always
+    ports:
+      - 3308:3306
+    volumes:
+      - ./MySQL/data:/var/lib/mysql
+    networks:
+      - eam_test
+    healthcheck:
+        test: ["CMD","mysql", "-u", "root", "-p123"]
+        interval: 30s
+        timeout: 10s
+        retries: 5
+# --------------------------------------------------------------------
+  # - The adminer is a tool for managing content in databases.
+  adminer:
+    image: adminer
+    container_name: adminer_eam_test_1
+    restart: always
+    ports:
+      - 8083:8080
+    networks:
+      - eam_test
+    depends_on:
+      database:
+        condition: service_healthy
+
+
+networks:
+  eam_test:
+      driver: bridge

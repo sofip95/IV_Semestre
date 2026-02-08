@@ -1,0 +1,19 @@
+service: aws-python-http-api-project
+frameworkVersion: '3'
+
+plugins:
+  - serverless-offline
+
+provider:
+  name: aws
+  runtime: python3.9
+
+functions:
+  serverless:
+    handler: handler.hello
+    events:
+      - httpApi:
+          path: /hello
+          method: get
+
+

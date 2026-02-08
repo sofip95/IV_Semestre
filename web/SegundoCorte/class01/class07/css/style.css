@@ -1,0 +1,58 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: beige;
+}
+
+div{
+  background-color: rgb(22, 170, 111);
+  border: 1px solid black;
+  margin: 10px;
+}
+
+div.container{
+  background-color: white;
+}
+
+div.table{
+  background-color: yellow !important;
+}
+
+div#row-e{
+  background-color: aquamarine;
+}
+
+div.row{
+  background-color: red;
+}
+
+div.row.row3#row-e{
+  background-color: purple;
+}
+
+div[special]{
+  background-color:chartreuse
+}
+
+div[special^="red"]{
+  background-color: white;
+}
+div[special$="1"]{
+  background-color: rgb(66, 20, 230);
+}
+
+div.row#row-e  p{
+  background-color: chocolate;
+}
+
+div.row:nth-child(2n){
+  background-color: azure;
+}
+
+div.row:nth-child(5n) > div.col:nth-child(2n+1){
+  background-color: deeppink;
+}
+  

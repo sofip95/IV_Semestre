@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" style="border-color: black; border-style: solid; border-width: 1px;">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Please fill the name" value="John" size="30" maxlength="10">
+        <br><br>
+   <label for="unused">Unused field</label>
+        <input type="text" name="unused" id="unused" placeholder="Please fill the value"  value="Un used value" disabled>
+        <br><br>
+  <label for="age">Age</label>
+        <input type="number" name="age" id="age" step="0.02">
+        <br><br>
+  <label for="range">Range</label>
+        <input type="range" name="range-v" id="range-v" step="0.1"  min="0" max="200"><b><div id="range-value"></div></b>
+        <br><br>
+  <label for="age">Color</label>
+        <input type="color" name="color-v" id="color-v" step="0.4"><b><div id="color-value"></div></b>
+        <br><br>
+        
+      <label for="m-status">Single</label>
+      <input type="radio" name="m-status" id="m-status" value="Single"><br>
+      <label for="m-status">Married</label>
+      <input type="radio" name="m-status" id="m-status" value="Married"><br>
+      <label for="m-status">Divorced</label>
+      <input type="radio" name="m-status" id="m-status" value="Divorced"><br>
+  <br><br>
+        <label for="sports">Football</label>
+        <input type="checkbox" name="sports" id="sports" value="Football"><br>
+        <label for="sports">Basketball</label>
+        <input type="checkbox" name="sports" id="sports" value="Basketball"><br>
+    <label for="description">Description</label>
+        <textarea name="description" id="description"></textarea>
+        <br><br>
+  <select name="gender" id="gender">
+          <option value="m">Male</option><!-- save "m" value/string-->
+          <option value="f">Female</option><!-- save "f" value/string-->
+          <option value="n">None</option><!-- save "n" value/string-->
+          <option>Other</option> <!-- save "Other" value/string-->
+        </select>
+        <br><br>
+  <label for="photo">Upload a Photo</label>
+        <input type="file" name="photo" accept="image/*">
+  
+        <br><br>
+  <select name="country" id="country" multiple style="width: 300px;">
+  
+          <optgroup label="America">
+            <option>Argentina</option>
+            <option selected="selected">Colombia</option>
+            <option>Chile</option>
+            <option>Ecuador</option>
+            <option>Perú</option>
+          </optgroup>
+          <optgroup label="Oceania">
+            <option>Tazmania</option>
+            <option>Sidney</option>
+          </optgroup>
+  </select>
+  <br><br>
+  <button><a href="../class04/index.html">Send</a></button>
+</body>
+</html>

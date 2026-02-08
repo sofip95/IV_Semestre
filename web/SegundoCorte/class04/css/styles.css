@@ -1,0 +1,57 @@
+*{
+    margin: 5px 10px;
+    border: 2px solid black;
+    padding: 10px 30px;
+    height: max-content;
+}
+
+.container{
+    display: flex;
+    margin: 5px 10px;
+    padding: 10px 30px;
+    justify-content: space-evenly;
+}
+
+.item-1,.item-2,.item-3{
+    background-color: rgb(252, 213, 228);
+    border-color: palevioletred;
+    display: flex;
+    margin: 2% 0%;
+    height: 150px;
+}
+div[class^=subitem-1]{
+    background-color: cornsilk;
+    border-color: rgb(201, 189, 173);
+}
+div[class^=subitem-2]{
+    background-color: rgb(255, 209, 255);
+    border-color: rgb(177, 108, 168);
+}
+div[class^=subitem-3]{
+    background-color: rgb(192, 231, 255);
+    border-color: rgb(102, 202, 202);
+}
+.subitem-32 div{
+    background-color: aquamarine;
+    border-color: rgb(0, 255, 170);
+}
+.item-2{
+   flex-direction: row-reverse;
+}
+.item-2 div{
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+.item-3>:first-of-type{
+    width: 285px;
+}
+.item-1,.item-3{
+   flex-direction: column;
+   align-items: center;
+}
+.subitem-32{
+    display: flex;
+}
+
+

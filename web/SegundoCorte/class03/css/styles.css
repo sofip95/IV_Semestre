@@ -1,0 +1,276 @@
+.container{
+    display: flex;
+    justify-self: center;
+    border-style: solid;
+    background-color: gray;
+    border-radius: 20px;
+    padding: 20px;
+    flex-direction: column;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    row-gap: 1px;
+}
+.header-top{
+    display: flex;
+    flex-direction: row;
+    column-gap: 7px;
+    width: 100%;
+}
+#logo{
+    display: flex;
+    font-size: 35px;
+    font-style: bold;
+    font-weight: 600;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    text-align: center;
+    width: 30%;
+    justify-content: center;
+    background-color: white;
+}
+
+#Banner{
+    display: flex;
+    font-style: bold;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    width: 50%;
+    justify-content: center;
+    padding-top: 20px;
+    background-color: white;
+}
+.square{
+    display: flex;
+    border-style: solid;
+    border-width: 1px;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+}
+#ColAction{
+    display: flex;
+    font-style: bold;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    justify-content: center;
+    width: 20%;
+    padding-top: 20px;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+}
+
+.header-bottom{
+    display: flex;
+    flex-direction: row;
+}
+
+.header-bottomItem{
+    display: flex;
+    border-style: solid;
+    border-width: 1px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    background-color: white;
+}
+#prodA{
+    background-color: lightblue;
+}
+#Homef{
+    background-color: lightblue;
+}
+.body{
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    padding: 10px;
+    background-color: white;
+    border-style: solid;
+    border-width: 2px;
+    height: 390px;
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.list{
+    display: flex;
+    border-style: solid;
+    border-width: 2px;
+    width: 220px;
+    height: 150px;
+}
+.list>ul{
+    list-style: none;
+    padding-inline-start: 5px;
+    margin-top: 2%;
+}
+.Adv{
+    display: flex;
+    border-style: solid;
+    border-width: 2px;
+    justify-content:center ;
+    align-items: center;
+    height: 190px;
+}
+.Adv > p {
+    border-style: solid;
+    border-color: rgb(202, 202, 202);
+    background-color: rgb(243, 239, 239);
+    padding: 2px;
+    border-radius: 10px;
+}
+
+.breadcrumbs{
+    display: flex;
+    flex-direction: rows;
+    column-gap: 10px;
+
+}
+.breadcrumbs p{
+    padding: 0%;
+    margin: 0%;
+}
+.link{
+    text-decoration: none;
+    color: black;
+}
+.content >h1{
+    font-size: 60px;
+    padding: 30px 0 0 0;
+    margin: 0%;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+}
+.footerItem{
+    display: flex;
+    border-style: solid;
+    border-width: 1px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    background-color: white;
+}
+
+@media screen and (max-width:  992px) {
+    
+    .header-top{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    row-gap:10px;
+    width: 100%
+    }
+    
+    #logo{
+       width: 100%;
+    }
+    #Banner{
+        align-items: center;
+        width: 78.5%;
+    }
+    #ColAction{
+        width:20%;
+    }
+    
+   .header-bottom{
+    margin-top: 1% ;
+    margin-bottom: 1%;
+    column-gap: 2%;
+   }
+   .header-bottomItem{
+    width: 15%;
+    height: 50px;
+   }
+   .body{
+    flex-direction: column;
+    height: min-content;
+   }
+   .left{
+    flex-direction: row;
+    width: 100%;
+    column-gap: 14px;
+    height:40%;
+    margin-bottom: 2%;
+   }
+   .list{
+    width: 35%;
+    height: auto;
+    
+   }
+   .Adv{
+    width: 65%;
+    height: auto;
+   }
+   .right{
+    height:100% ;
+    column-gap: 0%;
+   }
+   .breadcrumbs{
+    margin: 0%;
+    padding: 0%;
+   }
+   h1{
+    padding-top: 0 0 0 0;
+    margin: 0%;
+    
+   }
+   .content{
+    margin-top: 0%;
+    height: 10%;
+   }
+   .footer{
+    flex-direction: column;
+    padding-top: 1%;
+   }
+   .footerItem:not(:last-child){
+    margin-bottom: 7px;
+   }
+  }
+  
+  @media screen and (max-width: 600px) {
+    
+    .header-top{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        row-gap:10px;
+        width: 100%
+        }
+    #logo{
+        display: none;
+    }
+    #Banner{
+        width: 100%;
+    }
+    #ColAction{
+        width: 100%;
+    }
+    .header-bottom{
+        flex-direction: column;
+        
+    }
+    .header-bottomItem{
+        width: 100%;
+    }
+    .left{
+        flex-direction: column;
+    }
+    .left div{
+        width: 100%;
+    }
+  }

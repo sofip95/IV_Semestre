@@ -1,0 +1,11 @@
+@font-face {
+    font-family: Roboto-Italic;
+    src: url(../fonts/Roboto/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+    font-family: Roboto-Variable;
+    src: url(../fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+.container{
+    font-family: Roboto-Variable;
+}
